@@ -39,6 +39,14 @@ class ProdutoCatalogo:
     def get_estoque(self):
         return self.__estoque
 
-    @property
+    @property 
+    def estoque(self):
+        return self.__estoque
+    
+    @estoque.setter
+    def estoque(self, repor_estoque):
+
+        # excluir 1 dos _ de todos
+
 
     
